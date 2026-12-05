@@ -6,6 +6,7 @@
     ./btop.nix
     ./carapace.nix
     ./eza.nix
+    ./fastfetch.nix
     ./fish.nix
     ./firefox.nix
     ./fzf.nix

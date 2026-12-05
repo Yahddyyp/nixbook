@@ -116,10 +116,10 @@
         bindings = {
           "tab" = "pane::ActivateNextItem";
           "shift-tab" = "pane::ActivatePreviousItem";
-          "jj" = "vim::NormalBefore";
           "space w" = "workspace::Save";
           "space q" = "pane::CloseActiveItem";
           "space f" = "file_finder::Toggle";
+          "space space" = "file_finder::Toggle";
           "space r n" = "editor::Rename";
           "space e" = "project_panel::Toggle";
           "space c" = "buffer_search::Dismiss";
@@ -138,7 +138,6 @@
       {
         context = "Editor && vim_mode == normal && !menu";
         bindings = {
-          "space space" = "file_finder::Toggle";
           "U" = "editor::Redo";
         };
       }

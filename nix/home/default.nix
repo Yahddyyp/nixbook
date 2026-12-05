@@ -17,7 +17,6 @@
     neovim
     bun
     nodejs
-    fastfetch
     fd
     ripgrep
     tree
