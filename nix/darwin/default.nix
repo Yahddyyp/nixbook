@@ -108,6 +108,7 @@ in
       "karabiner-elements"
       "macpacker"
       "sf-symbols"
+      "rex-app"
     ];
   };
 

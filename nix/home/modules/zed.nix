@@ -27,6 +27,10 @@
         coloring = "indent_aware";
       };
 
+      prettier = {
+        allowed = true;
+      };
+
       tabs = {
         show_diagnostics = "errors";
       };
@@ -34,14 +38,18 @@
       colorize_brackets = true;
       use_smartcase_search = false;
 
-      which_key = {
-        delay_ms = 500;
-        enabled = false;
-      };
-
       format_on_save = "modifications_if_available";
       disable_ai = true;
       ui_font_family = "Maple Mono NF";
+      preview_tabs = {
+        enable_preview_from_file_finder = true;
+      };
+
+      markdown_preview = {
+        font_family = "Maple Mono NF";
+        font_size = 12;
+        code_font_family = "Maple Mono NF";
+      };
 
       git_panel = {
         file_icons = true;
@@ -69,7 +77,7 @@
 
       vim_mode = true;
       buffer_font_family = "Maple Mono NF";
-      ui_font_size = 12.0;
+      ui_font_size = 12;
       buffer_font_size = 12;
 
       terminal = {
