@@ -41,8 +41,9 @@
       format_on_save = "modifications_if_available";
       disable_ai = true;
       ui_font_family = "Maple Mono NF";
+
       preview_tabs = {
-        enable_preview_from_file_finder = true;
+        enabled = false;
       };
 
       markdown_preview = {
@@ -126,7 +127,7 @@
           "shift-tab" = "pane::ActivatePreviousItem";
           "space w" = "workspace::Save";
           "space q" = "pane::CloseActiveItem";
-          "space f" = "file_finder::Toggle";
+          "space f f" = "file_finder::Toggle";
           "space space" = "file_finder::Toggle";
           "space r n" = "editor::Rename";
           "space e" = "project_panel::Toggle";
@@ -166,6 +167,10 @@
       {
         context = "Editor && VimControl && !VimWaiting && !menu";
         bindings = {
+          "ctrl-h" = "workspace::ActivatePaneLeft";
+          "ctrl-j" = "workspace::ActivatePaneDown";
+          "ctrl-k" = "workspace::ActivatePaneUp";
+          "ctrl-l" = "workspace::ActivatePaneRight";
           "g 1" = [ "pane::ActivateItem" 0 ];
           "g 2" = [ "pane::ActivateItem" 1 ];
           "g 3" = [ "pane::ActivateItem" 2 ];
