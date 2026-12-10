@@ -25,7 +25,6 @@ in
     zen
     duti
     iina
-    kitty
     libreoffice-bin
     ghostty-bin
     osu-lazer-bin

@@ -17,7 +17,6 @@
     ./gpg.nix
     ./hunk.nix
     ./karabiner.nix
-    ./kitty.nix
     ./lazygit.nix
     ./man.nix
     ./mise.nix
