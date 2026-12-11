@@ -10,6 +10,7 @@ in
       pass-otp
       pass-audit
       pass-update
+      pass-file
       pass-tomb
     ]);
 
