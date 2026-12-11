@@ -1,0 +1,6 @@
+{ ... }:
+{
+  programs.pared = {
+    enable = true;
+  };
+}

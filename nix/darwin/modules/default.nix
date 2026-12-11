@@ -8,5 +8,6 @@
     ./spicetify.nix
     ./vesktop.nix
     ./nh.nix
+    ./pared.nix
   ];
 }

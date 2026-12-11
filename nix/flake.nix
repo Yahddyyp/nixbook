@@ -21,6 +21,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    pared = {
+      url = "github:4evy/pared";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     catppuccin = {
       url = "github:catppuccin/nix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -97,6 +102,7 @@
 
           inputs.nix-homebrew.darwinModules.nix-homebrew
           inputs.nix-mac-app-identity.darwinModules.default
+          inputs.pared.darwinModules.default
           inputs.spicetify-nix.darwinModules.default
           inputs.nixcord.darwinModules.nixcord
 

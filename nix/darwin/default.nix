@@ -90,14 +90,11 @@ in
 
     taps = [
       "raine/workmux"
-      "nikitabobko/tap"
-      "omlahore/tap"
     ];
 
     brews = [
       "mole"
       "workmux"
-      "removemacai"
     ];
 
     casks = [

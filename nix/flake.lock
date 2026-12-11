@@ -225,6 +225,26 @@
         "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
       }
     },
+    "pared": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795445100,
+        "narHash": "sha256-ozPNqSGy7zMcXHciIQ4iDgnpHyltckwlsQ2qgtQTS5A=",
+        "owner": "4evy",
+        "repo": "pared",
+        "rev": "82c5fddb4566cb8b7ae3b7da2f7fbc96ad83ddbd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "4evy",
+        "repo": "pared",
+        "type": "github"
+      }
+    },
     "pass-tomb-osx": {
       "inputs": {
         "flake-utils": "flake-utils",
@@ -256,6 +276,7 @@
         "nix-mac-app-identity": "nix-mac-app-identity",
         "nixcord": "nixcord",
         "nixpkgs": "nixpkgs",
+        "pared": "pared",
         "pass-tomb-osx": "pass-tomb-osx",
         "spicetify-nix": "spicetify-nix",
         "zen-browser": "zen-browser"
