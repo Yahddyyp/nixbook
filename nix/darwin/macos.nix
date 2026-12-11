@@ -87,6 +87,7 @@ in
     NSAutomaticDashSubstitutionEnabled = false;
     NSAutomaticQuoteSubstitutionEnabled = false;
     NSDocumentSaveNewDocumentsToCloud = false;
+    NSAutomaticInlinePredictionEnabled   = false;
     AppleKeyboardUIMode = 3;
     ApplePressAndHoldEnabled = false;
     "com.apple.trackpad.scaling" = 2.5;
