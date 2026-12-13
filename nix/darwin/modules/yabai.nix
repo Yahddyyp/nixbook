@@ -4,7 +4,7 @@
     enable = true;
     package = config.lib.appIdentity.mkAppBundle {
       package = pkgs.yabai;
-      identifier = "com.koekeishiya.yabai";
+      identifier = "com.asmvik.yabai";
     };
     enableScriptingAddition = true;
 

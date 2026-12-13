@@ -4,7 +4,7 @@
     enable = true;
     package = config.lib.appIdentity.mkAppBundle {
       package = pkgs.skhd;
-      identifier = "com.koekeishiya.skhd";
+      identifier = "com.asmvik.skhd";
     };
 
     skhdConfig = ''
