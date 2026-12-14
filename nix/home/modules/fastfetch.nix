@@ -103,7 +103,7 @@ in
           type = "battery";
           key = "bat";
           keyColor = "#A6E3A1";
-          format = "{capacity} {status}{?time-formatted} {time-hours}:{time-minutes:02} remaining{?}";
+          format = "{capacity} {status}{?time-formatted} {time-formatted} remaining{?}";
         }
         "break"
         {
