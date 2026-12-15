@@ -1,15 +1,2 @@
 .DS_Store
-*.local
-.zcompdump*
-.zsh_history
-.python_history
-*.stow-bak
-node_modules/
-__pycache__/
-.venv/
-.env
-*.key
-.gitconfig
 nix/result
-nix/configs/zed/themes/
-nix/configs/zed/prompts/
