@@ -31,7 +31,6 @@ in
     localsend
     anki-bin
     proton-vpn
-    zapfast
   ];
 
   # Apps that need stable identities for permission settings to persist
@@ -39,6 +38,7 @@ in
     helium
     obsidian
     zed-editor
+    zapfast
     handy
   ];
 
