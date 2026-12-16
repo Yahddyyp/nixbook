@@ -207,10 +207,6 @@
           "GitHub"
           "Youtube"
           "Reddit"
-          "Google Maps"
-          "Amazon"
-          "Spotify"
-          "ChatGPT"
         ];
 
         engines = {
@@ -228,26 +224,6 @@
           "Reddit" = {
             urls = [{ template = "https://www.reddit.com/search/?q={searchTerms}"; }];
             definedAliases = [ "rd" ];
-          };
-
-          "Google Maps" = {
-            urls = [{ template = "https://www.google.com/maps/search/{searchTerms}"; }];
-            definedAliases = [ "gm" ];
-          };
-
-          "Amazon" = {
-            urls = [{ template = "https://www.amazon.in/s?k={searchTerms}"; }];
-            definedAliases = [ "Amz" ];
-          };
-
-          "Spotify" = {
-            urls = [{ template = "https://open.spotify.com/search/{searchTerms}"; }];
-            definedAliases = [ "S" ];
-          };
-
-          "ChatGPT" = {
-            urls = [{ template = "https://chatgpt.com/?q={searchTerms}&hints=search"; }];
-            definedAliases = [ "cg" ];
           };
 
           "GitHub" = {
