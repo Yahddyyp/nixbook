@@ -8,14 +8,12 @@
     ./eza.nix
     ./fastfetch.nix
     ./fish.nix
-    ./firefox.nix
     ./fzf.nix
     ./gh-dash.nix
     ./gh.nix
     ./ghostty.nix
     ./git.nix
     ./gpg.nix
-    ./hunk.nix
     ./karabiner.nix
     ./lazygit.nix
     ./man.nix

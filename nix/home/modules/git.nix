@@ -23,7 +23,7 @@
 
       core = {
         editor = "nvim";
-        pager = "hunk pager";
+        pager = "tuicr --stdin";
       };
 
       interactive.diffFilter = "delta --color-only";
