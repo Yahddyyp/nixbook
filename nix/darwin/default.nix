@@ -28,13 +28,13 @@ in
     libreoffice-bin
     ghostty-bin
     osu-lazer-bin
-    firefox
     localsend
     anki-bin
     proton-vpn
+    zapfast
   ];
 
-  # Apps that need stable signing identities
+  # Apps that need stable identities for permission settings to persist
   system.appIdentity.apps = with pkgs; [
     helium
     obsidian
@@ -74,8 +74,6 @@ in
     autoMigrate = true;
     trust.taps = [
       "raine/workmux"
-      "nikitabobko/tap"
-      "omlahore/tap"
     ];
   };
 
