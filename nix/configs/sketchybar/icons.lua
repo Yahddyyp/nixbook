@@ -818,6 +818,7 @@ local icons = {
 	["Yubico Authenticator"] = ":yubico:",
 	["YubiKey Manager"] = ":yubico:",
 	["Yuque"] = ":yuque:",
+	["ZapFast"] = ":whats_app:",
 	["Z-Library"] = ":z_library:",
 	["zathura"] = ":preview:",
 	["Zed"] = ":zed:",
