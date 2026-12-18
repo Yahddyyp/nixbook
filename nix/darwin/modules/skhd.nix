@@ -28,10 +28,6 @@
       rcmd - return : open -n -a "Ghostty"
 
       # move window
-      #ctrl + alt - h : yabai -m window --warp west
-      #ctrl + alt - j : yabai -m window --warp south
-      #ctrl + alt - k : yabai -m window --warp north
-      #ctrl + alt - l : yabai -m window --warp east
       ctrl + alt - h : yabai -m window --swap west
       ctrl + alt - j : yabai -m window --swap south
       ctrl + alt - k : yabai -m window --swap north
@@ -50,12 +46,6 @@
       shift + alt - 9 : yabai -m window --space 9
       shift + alt - 0 : yabai -m window --space 0
 
-      # Open finder
-      # ctrl + alt - f : open -a "finder"
-
-      # Open spotify
-      # ctrl + alt - s : open -n -a "spotify"
-
       # open zen
       cmd + shift - return : open -n -a "zen"
 
@@ -70,16 +60,12 @@
           yabai -m window --resize left:50:0
 
       # Make window native fullscreen
-      ctrl + alt - return : yabai -m window --toggle zoom-fullscreen
-      shift + alt - f : yabai -m window --toggle native-fullscreen
+      ctrl + alt - return : yabai -m window --toggle native-fullscreen
+      shift + alt - f : yabai -m window --toggle zoom-fullscreen
 
       # Rotate layout
       shift + alt - p : yabai -m space --rotate 270
-      ctrl + alt - r : yabai -m space --rotate 90
-
-      # Layout 
-      alt - f : yabai -m space --layout float
-      alt - g : yabai -m space --layout bsp
+      ctrl + alt - p : yabai -m space --rotate 90
 
       # Hyper + 1 2 3 4 to switch spaces
       ctrl + alt + shift + cmd - 1 : yabai -m space --focus 1
@@ -92,10 +78,6 @@
       ctrl + alt + shift + cmd - 8 : yabai -m space --focus 8
       ctrl + alt + shift + cmd - 9 : yabai -m space --focus 9
       ctrl + alt + shift + cmd - 0 : yabai -m space --focus 0
-
-      # Layers
-      ctrl + alt - o : yabai -m window --toggle layer
-      ctrl + alt + shift - o : yabai -m window --layer below
 
       # Toggle sticky
       ctrl + alt - s : yabai -m window --toggle sticky
