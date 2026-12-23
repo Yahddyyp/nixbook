@@ -5,19 +5,9 @@ return {
       colorscheme = "mauve",
     },
   },
-  { "yahddyyp/mauve.nvim", lazy = false, priority = 1000 },
-
   {
-    "catppuccin/nvim",
-    name = "catppuccin",
+    "yahddyyp/mauve.nvim",
     lazy = false,
     priority = 1000,
-    opts = {
-      flavour = "mocha",
-    },
-  },
-  {
-    "rose-pine/neovim",
-    name = "rose-pine",
   },
 }
