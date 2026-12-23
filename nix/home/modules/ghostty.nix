@@ -17,7 +17,7 @@
       font-size = 12;
 
       cursor-style = "block";
-      cursor-style-blink = true;
+      cursor-style-blink = false;
 
       gtk-titlebar = false;
       macos-titlebar-style = "hidden";
