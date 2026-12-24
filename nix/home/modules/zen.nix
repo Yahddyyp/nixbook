@@ -210,9 +210,9 @@
         ];
 
         engines = {
-          google.metaData.alias = "g";
+          google.metaData.alias = "google";
           ddg.metaData.alias = "ddg";
-          bing.metaData.alias = "b";
+          bing.metaData.alias = "bing";
           wikipedia.metaData.alias = "wiki";
           perplexity.metaData.alias = "p";
 
@@ -239,7 +239,7 @@
           "MyNixOS" = {
             urls = [{ template = "https://mynixos.com/search?q={searchTerms}"; }];
             icon = "${pkgs.nixos-icons}/share/icons/hicolor/scalable/apps/nix-snowflake.svg";
-            definedAliases = [ "nix" ];
+            definedAliases = [ "mynixos" ];
           };
         };
       };
