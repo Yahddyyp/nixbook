@@ -176,6 +176,9 @@ in
       "com.apple.TextEdit" = {
         NSShowAppCentricOpenPanelInsteadOfUntitledFile = false;
       };
+      "com.apple.Accessibility" = {
+        PrefersNonBlinkingCursorIndicator = true;
+      };
     };
   };
 
