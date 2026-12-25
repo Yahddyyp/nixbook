@@ -19,15 +19,12 @@ return {
       "<cmd>Yazi cwd<cr>",
       desc = "Open the file manager in nvim's working directory",
     },
-    {
-      "<c-up>",
-      "<cmd>Yazi toggle<cr>",
-      desc = "Resume the last yazi session",
-    },
   },
   ---@type YaziConfig | {}
   opts = {
-    open_for_directories = false,
+    open_for_directories = true,
+    change_neovim_cwd_on_close = true,
+    open_multiple_tabs = true,
     keymaps = {
       show_help = "<f1>",
     },

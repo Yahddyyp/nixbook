@@ -7,6 +7,7 @@
 ## Installation (Using nix)
 ### Prerequisites:
 * Xcode Command Line Tools
+
 ```bash
 xcode-select --install
 ```
@@ -16,18 +17,14 @@ xcode-select --install
 curl --proto '=https' --tlsv1.2 -sSfL https://nixos.org/nix/install | sh -s -- --daemon
 ```
 
-Clone the repo into a dir called dotfiles:
+Clone the repository into `/etc/nix-darwin`:
+
 ```bash
-git clone https://github.com/Yahddyyp/nixbook.git ~/dotfiles
+sudo git clone https://github.com/Yahddyyp/nixbook.git /etc/nix-darwin
 ```
 
 > [!NOTE] 
-> git username/email are hardcoded in `nix/home/modules/git.nix` (edit them there).
-
-Set up `/etc/nix-darwin`:
-```bash
-sudo ln -s "$HOME/dotfiles/nix" /etc/nix-darwin
-```
+> git username/email are hardcoded in `home/modules/git.nix` (edit them there).
 
 Apply the configuration
 (first build only):

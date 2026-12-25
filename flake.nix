@@ -110,6 +110,8 @@
           {
             nixpkgs.overlays = [
               (import ./overlays/yabai.nix)
+              (import ./overlays/skhd.nix)
+              (import ./overlays/handy.nix)
             ];
           }
 

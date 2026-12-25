@@ -22,6 +22,7 @@
       auto_update = false;
       diff_view_style = "unified";
       relative_line_numbers = "enabled";
+      tab_bar.show = false;
       indent_guides = {
         enabled = true;
         coloring = "indent_aware";
@@ -111,8 +112,6 @@
       {
         context = "Workspace";
         bindings = {
-          "tab" = "pane::ActivateNextItem";
-          "shift-tab" = "pane::ActivatePreviousItem";
           "ctrl-h" = "workspace::ActivatePaneLeft";
           "ctrl-j" = "workspace::ActivatePaneDown";
           "ctrl-k" = "workspace::ActivatePaneUp";
@@ -123,12 +122,12 @@
       {
         context = "Editor && vim_mode == normal";
         bindings = {
-          "tab" = "pane::ActivateNextItem";
-          "shift-tab" = "pane::ActivatePreviousItem";
           "space w" = "workspace::Save";
           "space q" = "pane::CloseActiveItem";
           "space f f" = "file_finder::Toggle";
           "space space" = "file_finder::Toggle";
+          "space ," = "tab_switcher::ToggleAll";
+          "space f b" = "tab_switcher::ToggleAll";
           "space r n" = "editor::Rename";
           "space e" = "project_panel::Toggle";
           "space c" = "buffer_search::Dismiss";
@@ -138,9 +137,10 @@
           "ctrl-/" = "terminal_panel::Toggle";
           "space t" = "debug_panel::Toggle";
           "space g g" = "git_panel::Toggle";
+          "space S" = "buffer_search::DeployReplace";
           "escape" = [ "workspace::SendKeystrokes" ": n o h enter" ];
-          "n" = [ "workspace::SendKeystrokes" "n z z z" ];
-          "N" = [ "workspace::SendKeystrokes" "shift-n z z z" ];
+          "n" = [ "workspace::SendKeystrokes" "n z z" ];
+          "N" = [ "workspace::SendKeystrokes" "shift-n z z" ];
           "x" = [ "workspace::SendKeystrokes" "\" _ x" ];
         };
       }
@@ -171,16 +171,6 @@
           "ctrl-j" = "workspace::ActivatePaneDown";
           "ctrl-k" = "workspace::ActivatePaneUp";
           "ctrl-l" = "workspace::ActivatePaneRight";
-          "g 1" = [ "pane::ActivateItem" 0 ];
-          "g 2" = [ "pane::ActivateItem" 1 ];
-          "g 3" = [ "pane::ActivateItem" 2 ];
-          "g 4" = [ "pane::ActivateItem" 3 ];
-          "g 5" = [ "pane::ActivateItem" 4 ];
-          "g 6" = [ "pane::ActivateItem" 5 ];
-          "g 7" = [ "pane::ActivateItem" 6 ];
-          "g 8" = [ "pane::ActivateItem" 7 ];
-          "g 9" = [ "pane::ActivateItem" 8 ];
-          "g 0" = [ "pane::ActivateItem" 9 ];
         };
       }
       {
@@ -220,8 +210,15 @@
           "r" = "project_panel::Rename";
           "d" = "project_panel::Delete";
           "x" = "project_panel::Cut";
-          "c" = "project_panel::Copy";
+          "y" = "project_panel::Copy";
           "p" = "project_panel::Paste";
+        };
+      }
+      {
+        context = "Picker > Editor";
+        bindings = {
+          "ctrl-j" = "menu::SelectNext";
+          "ctrl-k" = "menu::SelectPrevious";
         };
       }
     ];

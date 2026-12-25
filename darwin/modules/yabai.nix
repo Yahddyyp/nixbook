@@ -6,10 +6,11 @@
       package = pkgs.yabai;
       identifier = "com.asmvik.yabai";
     };
+
     enableScriptingAddition = true;
 
     config = {
-      layout = "bsp";
+      layout = "scroll";
       window_placement = "second_child";
 
       top_padding = 8;
@@ -33,8 +34,7 @@
       window_shadow = "off";
 
       # Fork specific
-      mouse_bsp_live_resize = "on";
-      window_native_tabs = "on";
+      mouse_scroll_modifier = "fn";
     };
 
     extraConfig = ''
@@ -46,11 +46,9 @@
       # Disable specific apps
       yabai -m rule --add app="^System Settings$" manage=off
       yabai -m rule --add app="^Calculator$" manage=off
-      yabai -m rule --add app="^Shottr$" manage=off
-      yabai -m rule --add app="^ProtonVPN$" manage=off
       yabai -m rule --add app="^Raycast$" manage=off
+      yabai -m rule --add app="^Vicinae$" manage=off
       yabai -m rule --add app="^IINA$" manage=off
-      yabai -m rule --add app="^WhatsApp$" manage=off
       yabai -m rule --add app="^Vorssaint$" manage=off
 
       # Sketchybar integration

@@ -6,7 +6,7 @@
     ./borders.nix
     ./sketchybar.nix
     ./spicetify.nix
-    ./vesktop.nix
+    ./discord.nix
     ./nh.nix
     ./pared.nix
   ];

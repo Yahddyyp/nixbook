@@ -1,7 +1,5 @@
-{ config, pkgs, ... }:
+{ config, ... }:
 {
-  programs.gh.gitCredentialHelper.enable = false;
-
   programs.git = {
     enable = true;
 
@@ -10,7 +8,6 @@
       ".env"
       "*.local"
       "*.key"
-      ".venv/"
     ];
 
     settings = {
@@ -37,16 +34,6 @@
       push.autoSetupRemote = true;
 
       credential.helper = "osxkeychain";
-
-      credential."https://github.com".helper = [
-        ""
-        "${config.programs.gh.package}/bin/gh auth git-credential"
-      ];
-
-      credential."https://gist.github.com".helper = [
-        ""
-        "${config.programs.gh.package}/bin/gh auth git-credential"
-      ];
     };
 
     includes = [

@@ -8,12 +8,6 @@
     };
 
     skhdConfig = ''
-      # Rotate layout along y axis
-      shift + alt - y : yabai -m space --mirror y-axis
-
-      # Rotate layout along x axis
-      shift + alt - r : yabai -m space --mirror x-axis
-
       # Toggle window float
       ctrl + alt - t : yabai -m window --toggle float
       shift + alt - t : yabai -m window --toggle float --grid 4:4:1:1:2:2
@@ -46,26 +40,18 @@
       shift + alt - 9 : yabai -m window --space 9
       shift + alt - 0 : yabai -m window --space 0
 
-      # open zen
+      # Open zen
       cmd + shift - return : open -n -a "zen"
 
-      # resize window
-      fn - h : yabai -m window --resize left:-50:0; \
-          yabai -m window --resize right:-50:0
-      fn - j : yabai -m window --resize bottom:0:50; \
-          yabai -m window --resize top:0:50
-      fn - k : yabai -m window --resize top:0:-50; \
-          yabai -m window --resize bottom:0:-50
-      fn - l : yabai -m window --resize right:50:0; \
-          yabai -m window --resize left:50:0
+      # Resize windows
+      fn - h : yabai -m window --resize left:50:0 || yabai -m window --resize right:50:0
+      fn - j : yabai -m window --resize bottom:0:50 || yabai -m window --resize top:0:50
+      fn - k : yabai -m window --resize top:0:-50 || yabai -m window --resize bottom:0:-50
+      fn - l : yabai -m window --resize right:50:0 || yabai -m window --resize left:50:0
 
       # Make window native fullscreen
       ctrl + alt - return : yabai -m window --toggle native-fullscreen
       shift + alt - f : yabai -m window --toggle zoom-fullscreen
-
-      # Rotate layout
-      shift + alt - p : yabai -m space --rotate 270
-      ctrl + alt - p : yabai -m space --rotate 90
 
       # Hyper + 1 2 3 4 to switch spaces
       ctrl + alt + shift + cmd - 1 : yabai -m space --focus 1
@@ -81,6 +67,16 @@
 
       # Toggle sticky
       ctrl + alt - s : yabai -m window --toggle sticky
+
+      # Move the focused column
+      shift + alt - h : yabai -m window --swap-column prev
+      shift + alt - l : yabai -m window --swap-column next
+
+      # Toggle window into and out of the previous column
+      shift + alt - j : yabai -m window --toggle column
+
+      # Zoom the column while keeping neighbouring columns visible
+      alt - z : yabai -m window --toggle zoom-peek
     '';
   };
 

@@ -8,18 +8,6 @@ vim.keymap.set("i", "jk", "<Esc>", { desc = "Exit insert mode" })
 -- Files
 vim.keymap.set("n", "<leader>w", "<cmd>w<cr>", { desc = "Save file" })
 
--- Buffers
-vim.keymap.set("n", "<Tab>", "<cmd>bnext<cr>", { desc = "Next buffer" })
-vim.keymap.set("n", "<S-Tab>", "<cmd>bprev<cr>", { desc = "Previous buffer" })
-
-for i = 1, 9 do
-  vim.keymap.set("n", "g" .. i, "<cmd>BufferLineGoToBuffer " .. i .. "<cr>", {
-    desc = "Go to buffer " .. i,
-  })
-end
-
-vim.keymap.set("n", "g0", "<cmd>BufferLineGoToBuffer 10<cr>", { desc = "Go to buffer 10" })
-
 -- Search and movement
 vim.keymap.set("n", "<Esc>", "<cmd>nohlsearch<cr>", { desc = "Clear search highlight" })
 
@@ -36,7 +24,7 @@ vim.keymap.set("n", "x", '"_x', { desc = "Delete character without copying" })
 vim.keymap.set("v", "<", "<gv", { desc = "Indent left" })
 vim.keymap.set("v", ">", ">gv", { desc = "Indent right" })
 
-vim.keymap.set("n", "<leader>S", [[:%s/\<<C-r><C-w>\>/<C-r><C-w>/gI<Left><Left><Left>]], {
+vim.keymap.set("n", "<leader>S", [[:%s/\<<C-r><C-w>\>/<C-r><C-w>/gIc<Left><Left><Left><Left>]], {
   desc = "Replace word under cursor",
 })
 
